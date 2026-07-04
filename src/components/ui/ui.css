@@ -1,0 +1,116 @@
+/* 공통 UI 컴포넌트 스타일 */
+
+/* 카드 */
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: var(--space-5);
+}
+.card__head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: var(--space-4);
+}
+.card__title {
+  font-size: 16px;
+  font-weight: 700;
+}
+
+/* 통계 카드 (요약) */
+.stat {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+.stat__top {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  color: var(--sub);
+  font-size: 13px;
+  font-weight: 500;
+}
+.stat__icon {
+  display: grid;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  border-radius: 10px;
+  background: var(--primary-soft);
+  color: var(--primary);
+}
+.stat__value {
+  font-size: 26px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+.stat__foot {
+  font-size: 12.5px;
+  color: var(--sub);
+}
+
+/* 입력 */
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.field label {
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--sub);
+}
+.input {
+  border: 1.5px solid var(--border);
+  border-radius: var(--radius);
+  padding: 11px 13px;
+  background: var(--bg);
+  color: var(--text);
+  outline: none;
+  transition: 0.15s;
+  width: 100%;
+}
+.input:focus {
+  border-color: var(--primary);
+}
+.input::placeholder {
+  color: #aab8c2;
+}
+
+/* 검색 인풋 (아이콘 포함) */
+.searchbox {
+  position: relative;
+  flex: 1;
+  min-width: 180px;
+}
+.searchbox .icon {
+  position: absolute;
+  left: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--sub);
+}
+.searchbox .input {
+  padding-left: 42px;
+}
+
+/* 뱃지 */
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 12px;
+  font-weight: 500;
+  padding: 3px 9px;
+  border-radius: 999px;
+  background: var(--bg);
+  border: 1px solid var(--border);
+  color: var(--sub);
+}
+.badge--fixed {
+  background: var(--primary-soft);
+  border-color: transparent;
+  color: var(--primary);
+}

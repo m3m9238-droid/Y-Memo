@@ -1,0 +1,99 @@
+/* =========================================================
+   디자인 시스템 토큰 (레시피 값 정확히 준수)
+   색 조합: X · 블랙 & 블루
+   버튼: 외곽선  /  폰트: Noto Sans KR  /  아이콘: 듀오톤
+   ========================================================= */
+
+/* 색 조합: X · 블랙 & 블루 */
+:root {
+  --primary: #1d9bf0;
+  --text: #0f1419;
+  --sub: #536471;
+  --bg: #ffffff;
+  --surface: #ffffff;
+  --border: #eff3f4;
+
+  /* 파생 토큰 (베이스 확장) */
+  --primary-soft: rgba(29, 155, 240, 0.1);
+  --primary-hover: #1a8cd8;
+  --danger: #f4212e; /* 지출 강조 */
+  --success: #00ba7c; /* 수입 강조 */
+  --warning: #ffd400; /* 비상금/경고 */
+
+  --radius: 10px; /* 버튼 radius */
+  --radius-lg: 16px; /* 카드 radius */
+  --shadow-sm: 0 1px 2px rgba(15, 20, 25, 0.04);
+  --shadow-md: 0 4px 16px rgba(15, 20, 25, 0.06);
+
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+
+  --sidebar-w: 248px;
+}
+
+/* 버튼 모양: 외곽선 */
+.btn {
+  border-radius: 10px;
+  padding: 11px 19px;
+  font-weight: 700;
+  font-family: inherit;
+  font-size: 15px;
+  background: transparent;
+  color: var(--primary);
+  border: 1.5px solid var(--primary);
+  cursor: pointer;
+  transition: 0.15s;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  line-height: 1;
+}
+.btn:hover {
+  background: var(--primary);
+  color: #fff;
+}
+/* 선택 시 배경 채움 */
+.btn.is-active,
+.btn[aria-pressed='true'] {
+  background: var(--primary);
+  color: #fff;
+}
+.btn:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+/* 버튼 변형 (베이스 확장 — 동일한 외곽선 규칙 유지) */
+.btn--ghost {
+  border-color: var(--border);
+  color: var(--text);
+}
+.btn--ghost:hover {
+  background: var(--bg);
+  border-color: var(--sub);
+  color: var(--text);
+}
+.btn--sm {
+  padding: 7px 13px;
+  font-size: 13px;
+}
+.btn--block {
+  width: 100%;
+}
+
+/* 아이콘: 듀오톤 (Phosphor duotone) */
+.icon {
+  width: 24px;
+  height: 24px;
+  fill: currentColor;
+  stroke: none;
+  flex: none;
+}
+.icon .secondary {
+  opacity: 0.25;
+}
